@@ -1,0 +1,2 @@
+# Ignore MySQL local database data files
+mysql_data/
